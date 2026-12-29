@@ -1,0 +1,8 @@
+{
+  "type": "hash-preimage",
+  "algorithm": "sha256",
+  "digest": "748cd4c53d0bd1242d8121a4ba0b0ce1728bb66880d8b15de9f2aa2c3f2889ff",
+  "charset": "lower",
+  "min_length": 4,
+  "max_length": 4
+}
